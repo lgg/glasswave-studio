@@ -378,7 +378,7 @@
     });
     $('exportSettings').addEventListener('click',()=>settingsAction(async()=>{
         const doc=await makeDocument($('includeTrack').checked);
-        downloadBlob(new Blob([JSON.stringify(doc,null,2)],{type:'application/json'}),'liquid-glass-settings.json');
+        downloadBlob(new Blob([JSON.stringify(doc,null,2)],{type:'application/json'}),'glasswave-settings.json');
         $('settingsMessage').textContent='Settings exported.';
     }));
     async function importFile(file){
@@ -408,7 +408,7 @@
             await ensureFonts(c,scene);await scene.drawAt(audio.currentTime);
             const blob=await new Promise(resolve=>target.toBlob(resolve,'image/png'));
             if(!blob)throw new Error('Unable to save frame.');
-            downloadBlob(blob,'liquid-glass-frame.png');$('settingsMessage').textContent='PNG frame saved.';
+            downloadBlob(blob,'glasswave-frame.png');$('settingsMessage').textContent='PNG frame saved.';
         }finally{scene.dispose();}
     }));
 
