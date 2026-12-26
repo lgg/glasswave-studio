@@ -1,6 +1,6 @@
-# Issue #4 remediation audit
+# Initial Studio acceptance audit
 
-This follow-up addresses the gaps identified after PR #5. The original issue remains authoritative. Tests are synthetic and local; hardware-specific review must not be inferred from Windows hosted CI.
+Historical acceptance record of the Studio implementation and follow-up corrections. Tests are synthetic and local; hardware-specific review must not be inferred from Windows hosted CI.
 
 | Area | Remediation / evidence |
 |---|---|
@@ -18,7 +18,7 @@ This follow-up addresses the gaps identified after PR #5. The original issue rem
 | Quality and efficiency | CPU fast interpolation, reusable buffers, bounded optical map, real WebGL2 sampling + comparison/fallback, per-stage metrics, RSS sampling, PNG/JPEG decoded sample error, cancellation watcher. |
 | Manual verification | Real Soul/House artistic review, RTX 3060 hardware GPU throughput and long 4K encode are explicitly not covered by synthetic tests. |
 
-Automated acceptance is valid only for the exact green PR head and verified merged tree. The CI log is the source of measured benchmark results. Do not equate browser capability with accelerated performance.
+Automated acceptance is valid only for the exact tested commit and verified merged tree. The CI log is the source of measured benchmark results. Do not equate browser capability with accelerated performance.
 
 The first hosted run exercised actual shader sampling and found a visual regression: bass rings started behind the artwork. Ring expansion now begins near the bevel and moves outward faster, without fabricating a beat. The next SHA also adds touch/fullscreen/preset isolation, media collection, stale draft protection and additional source timing/RSS coverage.
 

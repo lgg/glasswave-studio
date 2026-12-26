@@ -355,7 +355,7 @@
             const cx=(portrait?W*.465:W*.5)+W*d.cardX/100,cy=(portrait?H*.44:H*.5)+H*d.cardY/100;
             const hasOriginalText=(l.titlePosition==='original'&&String(config.title||'').trim())||
                 (l.artistPosition==='original'&&String(config.artist||'').trim());
-            // Keep the upstream wide two-column composition unless track info is moved off that column.
+            // Keep the wide two-column composition unless track info is moved off that column.
             const side=landscape&&!!hasOriginalText;
             const cardW=(side?W*.78:portrait?W*.78:landscape?H*.72:W*.65)*scale;
             const artSize=(side?H*.46*scale:cardW*.79)*d.coverSize/100;

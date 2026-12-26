@@ -1,4 +1,4 @@
-"""Local-first Liquid Glass player and offline video studio."""
+"""Glasswave Studio: local music player and offline video studio."""
 import base64
 import hashlib
 import re
@@ -21,7 +21,7 @@ from settings import GROUPS, FIELDS, BACKGROUND_EFFECTS, NEW_EFFECTS, normalize_
 
 app = Flask(__name__)
 app.config.update(MAX_CONTENT_LENGTH=300 * 1024 * 1024,
-                  DATA_DIR=Path(os.environ.get("LIQUID_GLASS_DATA", Path(__file__).parent / "data")),
+                  DATA_DIR=Path(os.environ.get("GLASSWAVE_DATA", os.environ.get("LIQUID_GLASS_DATA", Path(__file__).parent / "data"))),
                   PROJECT_TTL=24 * 3600)
 LOCK = threading.RLock()
 JOBS = {}
@@ -754,7 +754,7 @@ def download(project_id):
         if JOBS.get(project_id, {}).get("state") != "done":
             abort(404)
         return send_from_directory(path, "render.mp4", as_attachment=True,
-                                   download_name="liquid-glass-video.mp4", mimetype="video/mp4")
+                                   download_name="glasswave-video.mp4", mimetype="video/mp4")
 
 
 if __name__ == "__main__":

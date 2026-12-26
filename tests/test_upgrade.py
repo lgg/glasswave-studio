@@ -1,4 +1,4 @@
-"""Acceptance coverage for the fork-specific Studio upgrade; synthetic media only."""
+"""Acceptance coverage for Glasswave Studio; synthetic media only."""
 import base64
 import io
 import os

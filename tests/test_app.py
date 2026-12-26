@@ -135,7 +135,7 @@ class IntegrationTest(unittest.TestCase):
         try:
             page.goto(self.url)
             self.assertEqual(page.locator("body").evaluate("e => getComputedStyle(e).backgroundColor"),"rgb(0, 0, 0)")
-            self.assertEqual(page.locator("h1").inner_text(),"Immersive Music Player")
+            self.assertEqual(page.locator("h1").inner_text(),"Glasswave Studio")
             self.assertIn("Select Audio File",page.locator("#chooseFile").inner_text())
             self.assertEqual(page.locator("input[name=mode]:checked").input_value(),"player")
             page.evaluate("""encoded => {

@@ -17,9 +17,9 @@
 {% endif %}
 {% endmacro %}
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Create video · Liquid Glass</title><link rel="stylesheet" href="{{ url_for('static', filename='studio.css') }}"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Create video · Glasswave Studio</title><link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='brand/icon.svg') }}"><link rel="stylesheet" href="{{ url_for('static', filename='studio.css') }}"></head>
 <body class="studio">
-<header class="studio-header"><a href="/" class="back">← New track</a><h1>Create video</h1><span class="header-mark" aria-hidden="true">♫</span></header>
+<header class="studio-header"><a href="/" class="back">← New track</a><h1>Create video</h1><img class="header-mark" src="{{ url_for('static', filename='brand/icon.svg') }}" width="30" height="30" alt="Glasswave Studio"></header>
 <main class="studio-layout">
     <section class="preview-panel glass" aria-label="Video preview">
         <div class="preview-top"><span>Preview</span><span class="muted" id="resolution">1080 × 1920</span></div>

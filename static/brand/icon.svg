@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+  <defs>
+    <linearGradient id="tile" x1="20" y1="0" x2="145" y2="160" gradientUnits="userSpaceOnUse"><stop stop-color="#23263d"/><stop offset=".48" stop-color="#11131f"/><stop offset="1" stop-color="#090b13"/></linearGradient>
+    <linearGradient id="ribbon" x1="22" y1="110" x2="138" y2="42" gradientUnits="userSpaceOnUse"><stop stop-color="#7262df"/><stop offset=".35" stop-color="#c5bfff"/><stop offset=".67" stop-color="#a7e9f9"/><stop offset="1" stop-color="#6c8fff"/></linearGradient>
+    <linearGradient id="lower" x1="18" y1="84" x2="142" y2="92" gradientUnits="userSpaceOnUse"><stop stop-color="#483aa8"/><stop offset=".52" stop-color="#7c6fc5"/><stop offset="1" stop-color="#60b7db"/></linearGradient>
+    <filter id="glow" x="-35%" y="-70%" width="170%" height="240%"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+  <rect x="3" y="3" width="154" height="154" rx="38" fill="url(#tile)" stroke="#464d75" stroke-width="1.5"/>
+  <rect x="9" y="9" width="142" height="142" rx="32" stroke="#f0f3ff" stroke-opacity=".09"/>
+  <path d="M22 99C45 99 40 56 65 56C92 56 85 105 109 105C126 105 131 80 138 67" stroke="#8e8dff" stroke-width="20" stroke-linecap="round" opacity=".34" filter="url(#glow)"/>
+  <path d="M22 109C48 109 44 82 66 82C89 82 90 119 110 119C124 119 132 108 138 94" stroke="url(#lower)" stroke-opacity=".68" stroke-width="10" stroke-linecap="round"/>
+  <path d="M22 88C44 88 42 39 66 39C94 39 87 95 111 95C126 95 130 69 138 52" stroke="url(#ribbon)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 83C42 83 44 34 66 34C95 34 87 90 111 90C124 90 130 65 136 50" stroke="#fff" stroke-opacity=".62" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M22 93C44 93 45 45 66 45C91 45 88 101 111 101C126 101 133 75 140 56" stroke="#272b75" stroke-opacity=".42" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
